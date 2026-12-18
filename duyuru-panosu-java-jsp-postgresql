@@ -1,0 +1,1 @@
+Eclipse IDE ve Apache Tomcat üzerinde çalışan, ekstra servlet dosyası gerektirmeden doğrudan PostgreSQL (pgAdmin) veritabanına kayıt ekleyen ve mesajları listeleyen Java JSP duyuru panosu uygulaması.
