@@ -1,0 +1,6 @@
+CREATE TABLE t_duyurular (
+    id SERIAL PRIMARY KEY,
+    gonderen VARCHAR(80) NOT NULL,
+    mesaj TEXT NOT NULL,
+    tarih TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
